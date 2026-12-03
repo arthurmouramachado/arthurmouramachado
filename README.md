@@ -4,7 +4,7 @@
   
 <div align="center">
   <a href="https://github.com/stats-organization/github-stats-extended">
-    <img height="180" src="https://github-stats-extended.vercel.app/api?username=arthu.rmachadoo&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+    <img height="180" src="https://github-stats-extended.vercel.app/api?username=arthurmouramachado&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/stats-organization/github-stats-extended">
     <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=arthurmouramachado&layout=compact&theme=tokyonight" alt="Top Langs" />
